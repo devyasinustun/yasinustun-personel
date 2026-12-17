@@ -93,7 +93,7 @@ Sabit (sticky) üst menü: bölümlere çapa linkleri + TR/EN geçişi + tema d�
 ├── robots.txt
 ├── sitemap.xml
 ├── content/              # İçerik kaynağı (yayınlanmaz, deploy'a dahil etme)
-└── docs/                 # Yol haritası (yayınlanmaz)
+└── docs/                 # Yol haritası ve sunucu notları (yayınlanmaz)
 ```
 
 ## Çalışma şekli
@@ -102,9 +102,16 @@ Sabit (sticky) üst menü: bölümlere çapa linkleri + TR/EN geçişi + tema d�
 - Değişiklikten sonra sayfayı yerelde aç (`python3 -m http.server 8000`) ve kontrol et: mobil ve masaüstü genişlik, açık/koyu tema, TR/EN geçişi, CV linki.
 - İçerikte yazım hatası veya tutarsızlık görürsen düzeltme önerisini kullanıcıya sor, kendin içerik değiştirme.
 
+## Hosting ve yayın (kararlaştırıldı)
+
+- Hosting: ustunsoft.com aboneliğindeki **Windows Plesk (IIS)** sunucusu. Panel Plesk, cPanel değil.
+- `.htaccess` çalışmaz. Sunucu tarafı ayarlar (yönlendirme, başlıklar vb.) `web.config` ile yapılır.
+- `yasinustun.com` Plesk'te ayrı bir domain; DNS ve HTTPS hazır. HTTP→HTTPS ve `www`→`yasinustun.com` 301 yönlendirmeleri Plesk'te açık.
+- Yayın: `scripts/paketle.ps1` ile `_yayin/` üretilir, içindekiler FileZilla veya Plesk Dosya Yöneticisi ile domain'in belge kök klasörüne (Plesk → domain → Hosting & DNS → Hosting → Document root) yüklenir.
+- Eski `yasinustun.ustunsoft.com` adresi 301 ile `yasinustun.com`'a yönleniyor, yol korunuyor (`/en/` → `/en/`). Bunu eski alt alan adının belge kökündeki `web.config` yapıyor; kaynağı `docs/eski-adres-yonlendirme/web.config`. Alt alan adını ve SSL sertifikasını silme: daha önce gönderilmiş CV'lerdeki linkler buna bağlı.
+- Profil fotoğrafı kullanılıyor (`assets/img/profile.jpg` ve `.webp`).
+- TR ve EN CV PDF'leri hazır (bkz. "CV indirme").
+
 ## Kullanıcıya sorulacak açık konular
 
-- Hosting nerede? (ustunsoft.com'un mevcut hostingi / cPanel mi, GitHub Pages mi, Cloudflare Pages mi?) Deploy fazından önce sor.
-- `yasinustun.com` için DNS kaydı yapıldı mı? Eski `yasinustun.ustunsoft.com` adresi yeni adrese 301 ile yönlendirildi mi?
-- Profil fotoğrafı kullanılacak mı?
-- İngilizce CV PDF'i hazır mı?
+Şu an açık konu yok. Yeni bir karar gerekirse buraya ekle.

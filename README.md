@@ -25,8 +25,8 @@ Bu klasör, kişisel CV sitemi Claude Code ile oluşturmak için hazırlandı.
 ## Yayına alma (FileZilla / FTP)
 
 1. Proje klasöründe: `powershell -ExecutionPolicy Bypass -File scripts\paketle.ps1`
-2. FileZilla ile sunucuya bağlan, `yasinustun.com` alan adının kök klasörüne gir
-   (cPanel'de ana alan adıysa `public_html`, eklenti (addon) alan adıysa genellikle `public_html/yasinustun.com` ya da `yasinustun.com`).
+2. FileZilla ile sunucuya bağlan (ya da Plesk Dosya Yöneticisi'ni aç), `yasinustun.com` domain'inin
+   belge kök klasörüne gir. Klasör adı Plesk → yasinustun.com → Hosting & DNS → Hosting → Document root'ta yazar.
 3. Sunucudaki eski site dosyalarını yedekle (bilgisayarına indir), sonra sil.
    Özellikle eski `index.php` kalırsa sunucu yeni `index.html` yerine onu açabilir.
 4. `_yayin/` klasörünün **içindekileri** (klasörün kendisini değil) sunucudaki köke sürükle.
