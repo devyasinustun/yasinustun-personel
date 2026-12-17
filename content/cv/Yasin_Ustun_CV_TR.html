@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<!--
+  Türkçe CV kaynağı (yayınlanmaz). EN karşılığı: Yasin_Ustun_CV_EN.html
+  İkisi aynı düzende ve içerikte tutulur; stil ortak: cv.css
+  PDF'leri yeniden üretmek için:
+    powershell -ExecutionPolicy Bypass -File scripts\cv-pdf.ps1
+  Çıktı: assets/cv/Yasin_Ustun_CV_TR.pdf
+  Not: Telefon numarası bilerek yok (site herkese açık).
+-->
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Yasin Üstün — CV</title>
+<meta name="author" content="Yasin Üstün">
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+  <header>
+    <h1>Yasin Üstün</h1>
+    <p class="role">Senior .NET Developer</p>
+    <p class="contact">
+      Maltepe, İstanbul<span class="sep">|</span><a href="mailto:bm.yasinustun@gmail.com">bm.yasinustun@gmail.com</a><span class="sep">|</span><a href="https://www.linkedin.com/in/yasin-%C3%BCst%C3%BCn-aa80669b/">linkedin.com/in/yasin-üstün-aa80669b</a><span class="sep">|</span><a href="https://yasinustun.com/">yasinustun.com</a>
+    </p>
+  </header>
+
+  <section class="section">
+    <h2>Özet</h2>
+    <p class="summary">Finans sektöründe 9+ yıllık deneyime sahip Senior .NET Developer. Bankacılık (Ziraat Katılım, Türkiye Finans) ve sermaye piyasaları (OYAK Yatırım) projelerinde legacy uygulamaların modern .NET'e dönüşümü, REST/SOAP servis entegrasyonları (KKB, TKKB, GİB) ve ödeme sistemi entegrasyonları (iyzico, PayPal) alanlarında uzman. Temel teknolojiler: C#, ASP.NET Core, Blazor, MSSQL, Redis, RabbitMQ, Azure DevOps CI/CD, Kubernetes.</p>
+  </section>
+
+  <section class="section">
+    <h2>Beceriler</h2>
+    <ul class="skills">
+      <li><b>Diller ve Framework'ler:</b> C#, .NET 8+, .NET Core, .NET Framework 4.8, ASP.NET Core Web API, ASP.NET MVC, ASP.NET Web Forms, Razor Pages, Blazor, VB.NET, Windows Service</li>
+      <li><b>UI Bileşenleri:</b> DevExpress Blazor (v25.1), DevExpress WinForms, HTML, CSS, JavaScript, Bootstrap</li>
+      <li><b>Mimari ve Yöntemler:</b> RESTful API, SOAP, mikroservis mimarisi, Design Patterns, SOLID, legacy modernizasyon, Scrum, SDLC</li>
+      <li><b>Veri:</b> Microsoft SQL Server (MSSQL), T-SQL, stored procedure optimizasyonu, Entity Framework, ADO.NET, NPoco (Micro ORM), Redis, Elasticsearch</li>
+      <li><b>Mesajlaşma ve Otomasyon:</b> RabbitMQ, n8n</li>
+      <li><b>Entegrasyonlar:</b> iyzico, PayPal, KKB (Kredi Kayıt Bürosu), TKKB, GİB e-Fatura (UBL), kargo ve SMS servisleri</li>
+      <li><b>DevOps ve Araçlar:</b> Azure DevOps (CI/CD pipeline), Git, TFS, Kubernetes (Rancher), Helm, IIS, Jira</li>
+      <li><b>Mobil ve Oyun (kişisel):</b> Flutter, Dart, Unity (C#)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>İş Deneyimi</h2>
+
+    <div class="job">
+      <div class="job-head row">
+        <div class="title">Senior .NET Developer <span>| OYAK Yatırım Menkul Değerler A.Ş., İstanbul</span></div>
+        <div class="date">01.2025 – Halen</div>
+      </div>
+      <ul class="points">
+        <li>Şirket içinde farklı iş birimlerinin kullandığı kurumsal portalın .NET Framework 4.8'den DevExpress Blazor ve güncel .NET sürümüne dönüşüm (migration) projesinde aktif geliştirici olarak çalışıyorum.</li>
+        <li>İş kurallarının portalde değil ekiplerin kendi API'lerinde tutulduğu modüler mimaride, farklı ekiplere ait modüllerin REST API entegrasyonlarını ve ekranlarını ekip gereksinimlerine göre tasarlayıp geliştiriyorum.</li>
+        <li>Kendi ekibimizin ASP.NET Core Web API servislerini ve DevExpress Blazor ekranlarını uçtan uca geliştirip portala entegre ediyorum.</li>
+        <li>MSSQL üzerinde veri modelleme ve sorgu geliştirme yapıyor, Redis ile önbellekleme (caching) katmanını kullanarak yanıt sürelerini iyileştiriyorum.</li>
+        <li>Zamanlanmış işler (job) ve belirli iş kuralı otomasyonları için n8n iş akışları geliştiriyorum.</li>
+        <li>Azure DevOps CI/CD pipeline'ları ile build ve deploy süreçlerini yürütüyor; Kubernetes (Rancher) ve Helm tabanlı test ortamlarında dağıtım ve sorun giderme yapıyorum.</li>
+        <li>Jira üzerinden görev ve sprint takibi yapıyor, iş birimleriyle gereksinim analizinde birebir çalışıyorum.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head row">
+        <div class="title">Kıdemli Yazılım Geliştirme Uzmanı <span>| Porte (ETTS), İstanbul</span></div>
+        <div class="date">04.2023 – 01.2025</div>
+      </div>
+      <ul class="points">
+        <li>.NET Core Web API ile geliştirilen e-ticaret projesinin backend'ini geliştirdim; mobil ve web front-end için REST servisleri yazdım.</li>
+        <li>VB.NET ile yazılmış lojistik uygulamasını veritabanı ve ekran tasarımları dahil .NET Core Razor Pages altyapısına uçtan uca dönüştürdüm.</li>
+        <li>Türkiye'den ABD'ye gönderim yapan firmalar için .NET Core Web API ve NPoco ile REST servisleri geliştirdim, firma entegrasyon süreçlerini yönettim.</li>
+        <li>iyzico ve PayPal ödeme sistemi entegrasyonlarını ve yurt içi kargo SOAP servis entegrasyonunu yaptım.</li>
+        <li>Ekran ve rapor performans optimizasyonları yaptım.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head row">
+        <div class="title">Kıdemli Yazılım Geliştirme Uzmanı <span>| Kafein Teknoloji (Ziraat Katılım Bankası projesi), İstanbul</span></div>
+        <div class="date">10.2020 – 04.2023</div>
+      </div>
+      <ul class="points">
+        <li>Ziraat Katılım Bankası BT bünyesinde Müşteri-CRM ekibinde, .NET tabanlı Pusula (Intertech) bankacılık uygulaması üzerinde geliştirme yaptım.</li>
+        <li>ASP.NET Web Forms ekranlarını ASP.NET MVC'ye dönüştürdüm, .NET Core ile yeni ekranlar geliştirdim.</li>
+        <li>TKKB'ye iletilen müşteri şikayetlerinin bankanın sistemine alınması ve aksiyon alınması için ekranları ve REST servis entegrasyonunu geliştirdim.</li>
+        <li>SOAP servisleri geliştirdim; rapor ve ekranların stored procedure optimizasyonlarını yaptım.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head row">
+        <div class="title">Yazılım Geliştirme Uzmanı <span>| Türkiye Finans Katılım Bankası, İstanbul</span></div>
+        <div class="date">09.2019 – 10.2020</div>
+      </div>
+      <ul class="points">
+        <li>Kurumsal Krediler Müdürlüğü kredi kullandırım ekibinde Scrum ve SDLC süreçleriyle çalıştım.</li>
+        <li>DevExpress WinForms ile geliştirilmiş kredi uygulamasında geliştirme yaptım.</li>
+        <li>Şubelerde kullanılan VB Forms uygulamasının .NET WinForms altyapısına dönüşüm projesinde görev aldım.</li>
+        <li>Kredilerin KKB'ye (Kredi Kayıt Bürosu) bildirimi için REST servis entegrasyonunu ve SOAP servislerini geliştirdim.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head row">
+        <div class="title">Yazılım Geliştirme Uzmanı <span>| eLogo, Gebze, Kocaeli</span></div>
+        <div class="date">02.2019 – 07.2019</div>
+      </div>
+      <ul class="points">
+        <li>e-Fatura mükelleflerinin faturalarını GİB'e ileten ve UBL doğrulaması yapan SOAP web servislerini geliştirdim.</li>
+        <li>Müşterilerin fatura durumlarını izleyip aksiyon aldığı ASP.NET MVC portalını geliştirdim.</li>
+        <li>ASP.NET MVC, DevExpress ve Entity Framework ile İSG (iş sağlığı ve güvenliği) uygulaması geliştirdim.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head row">
+        <div class="title">Yazılım Geliştirme Uzmanı <span>| Logo Yazılım, Gebze, Kocaeli</span></div>
+        <div class="date">11.2016 – 02.2019</div>
+      </div>
+      <ul class="points">
+        <li>ASP.NET ve ASP.NET MVC ile geliştirilmiş CRM uygulamasının altyapı ekibinde Scrum ile çalıştım.</li>
+        <li>Müşteri SMS gönderim entegrasyonunu SOLID prensipleri ve design pattern'lere uygun olarak geliştirdim.</li>
+        <li>ADO.NET tabanlı MVC projesine NPoco micro ORM'i entegre edip ekibe aktarımını yaptım.</li>
+        <li>Yalnızca Internet Explorer'da çalışan uygulamayı çapraz tarayıcı uyumlu hale getirdim; rapor optimizasyonları yaptım.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head row">
+        <div class="title">Freelance Yazılım Geliştirici <span>| T1 Yazılım, İstanbul</span></div>
+        <div class="date">01.2015 – 10.2016</div>
+      </div>
+      <ul class="points">
+        <li>PHP ve MySQL ile geliştirilen CRM uygulamasına iyzico ödeme entegrasyonu, SMS gönderim servisi ve müşteri talep formu geliştirdim.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Projeler</h2>
+    <ul class="plain">
+      <li>Flutter ile mağazada yayınlanmak üzere mobil uygulamalar geliştiriyorum (bildirim, reklam entegrasyonu, uygulama içi satın alma).</li>
+      <li>Unity ve C# ile oyun geliştiriyorum.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Eğitim</h2>
+    <p class="row"><span><b>İstanbul Üniversitesi</b> | Bilgisayar Mühendisliği (Lisans)</span><span class="date">2013 – 2017</span></p>
+  </section>
+
+  <section class="section">
+    <h2>Sertifikalar</h2>
+    <ul class="plain">
+      <li>Angular Eğitimi | Udemy | 2026</li>
+      <li>Microservice Eğitimi | Udemy | 2023</li>
+      <li>.NET Core Eğitimi | Udemy | 2022</li>
+      <li>Design Patterns Eğitimi | BT Akademi | 2018</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Diller</h2>
+    <p>Türkçe: Ana dil<span class="sep"> | </span>İngilizce: Orta-İleri (B2)</p>
+  </section>
+
+  <section class="section">
+    <h2>Ek Bilgiler</h2>
+    <p>Askerlik durumu: Muaf<span class="sep"> | </span>Sürücü belgesi: B sınıfı</p>
+  </section>
+</body>
+</html>

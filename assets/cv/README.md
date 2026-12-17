@@ -1,8 +1,10 @@
 # CV dosyaları
 
-Buraya şu adlarla koy:
+- `Yasin_Ustun_CV_TR.pdf` — Türkçe CV
+- `Yasin_Ustun_CV_EN.pdf` — İngilizce CV
 
-- `Yasin_Ustun_CV_TR.pdf` — Türkçe CV (zorunlu)
-- `Yasin_Ustun_CV_EN.pdf` — İngilizce CV (hazır olunca)
+İkisi de `content/cv/` altındaki HTML kaynaklarından üretilir, elle değiştirme:
 
-Not: CV'de telefon numaran var. Site herkese açık olacağı için, istersen siteye koyacağın PDF'ten telefonu çıkarıp sadece e-posta bırakabilirsin.
+    powershell -ExecutionPolicy Bypass -File scripts\cv-pdf.ps1
+
+Telefon numarası bilerek yok (site herkese açık). Dosya adları sabit kalmalı.

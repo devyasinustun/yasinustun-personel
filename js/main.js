@@ -1,5 +1,5 @@
 /*
- * yasinustun.ustunsoft.com — küçük iyileştirmeler
+ * yasinustun.com — küçük iyileştirmeler
  * İçerik JS olmadan da tam okunur. Bu dosya yalnızca:
  *   1) tema değiştirici (sistem tercihi + localStorage)
  *   2) mobil menü

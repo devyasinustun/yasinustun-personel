@@ -7,8 +7,8 @@ Thumbs.db
 # Yayın paketi (scripts\paketle.ps1 üretir)
 _yayin/
 
-# TR CV PDF'i telefon numarası içeriyor ve repo public: git'e girmesin.
-# Telefonsuz sürümü hazır olunca bu satırı silip PDF'i commit edebilirsin.
-assets/cv/*.pdf
-# EN CV telefonsuz üretiliyor (content/cv/ kaynağından), repoda kalabilir.
-!assets/cv/Yasin_Ustun_CV_EN.pdf
+# Not: assets/cv/ altındaki TR ve EN CV PDF'leri content/cv/ kaynaklarından
+# telefonsuz üretiliyor, repoda kalabilir. Telefonlu bir PDF koyarsan buraya ekle.
+
+# Sunucudan indirilen yedekler (iç sunucu yolları içerebilir)
+docs/eski-adres-yonlendirme/backup/

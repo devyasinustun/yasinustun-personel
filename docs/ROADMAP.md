@@ -31,7 +31,7 @@ Faz 4: Her iki sayfaya meta description, canonical, Open Graph, Twitter Card ve 
 ## Faz 5 — Yayına alma
 
 ```
-Faz 5: Siteyi yayına hazırla. Önce bana hosting'in ne olduğunu sor. content/ ve docs/ klasörleri deploy'a dahil edilmesin. Seçilen hosting için adım adım yükleme talimatı ver (cPanel/FTP ise hangi klasöre, GitHub Pages/Cloudflare Pages ise repo ve DNS ayarları, yasinustun.ustunsoft.com için CNAME/A kaydı). HTTPS'in açık olduğunu kontrol ettir.
+Faz 5: Siteyi yayına hazırla. Önce bana hosting'in ne olduğunu sor. content/ ve docs/ klasörleri deploy'a dahil edilmesin. Seçilen hosting için adım adım yükleme talimatı ver (cPanel/FTP ise hangi klasöre, GitHub Pages/Cloudflare Pages ise repo ve DNS ayarları, yasinustun.com için CNAME/A kaydı). HTTPS'in açık olduğunu kontrol ettir.
 ```
 
 ---

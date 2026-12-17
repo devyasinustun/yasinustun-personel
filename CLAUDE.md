@@ -1,11 +1,11 @@
-# CLAUDE.md — yasinustun.ustunsoft.com
+# CLAUDE.md — yasinustun.com
 
 Bu dosya Claude Code için proje talimatıdır. Her oturumda önce bunu oku.
 
 ## Proje özeti
 
 Yasin Üstün'ün (Senior .NET Developer) kişisel tanıtım ve CV sitesi.
-Adres: **https://yasinustun.ustunsoft.com**
+Adres: **https://yasinustun.com**
 
 Amaç:
 1. İşe alımcıların ve İK'nın 30 saniyede "kim, ne yapıyor, ne kadar deneyimli" sorularının cevabını alması
@@ -51,6 +51,7 @@ Sabit (sticky) üst menü: bölümlere çapa linkleri + TR/EN geçişi + tema d�
 - Buton `<a href="assets/cv/Yasin_Ustun_CV_TR.pdf" download>` şeklinde olsun. İngilizce sayfada EN PDF varsa onu, yoksa TR PDF'i göster.
 - PDF dosyası yoksa linki kırık bırakma: dosyanın varlığını kontrol et, yoksa kullanıcıya hatırlat.
 - CV güncellendiğinde sadece PDF'i değiştirmek yetmeli; dosya adı sabit kalır.
+- PDF'ler `content/cv/Yasin_Ustun_CV_TR.html` ve `_EN.html` kaynaklarından `scripts/cv-pdf.ps1` ile üretilir. İki CV aynı düzende (ortak `content/cv/cv.css`) ve içerikte senkron tutulur, ikisi de en fazla 2 sayfa, ikisi de telefonsuz.
 
 ## Tasarım yönü
 
@@ -104,6 +105,6 @@ Sabit (sticky) üst menü: bölümlere çapa linkleri + TR/EN geçişi + tema d�
 ## Kullanıcıya sorulacak açık konular
 
 - Hosting nerede? (ustunsoft.com'un mevcut hostingi / cPanel mi, GitHub Pages mi, Cloudflare Pages mi?) Deploy fazından önce sor.
-- `yasinustun.ustunsoft.com` için DNS (alt alan adı) kaydı yapıldı mı?
+- `yasinustun.com` için DNS kaydı yapıldı mı? Eski `yasinustun.ustunsoft.com` adresi yeni adrese 301 ile yönlendirildi mi?
 - Profil fotoğrafı kullanılacak mı?
 - İngilizce CV PDF'i hazır mı?

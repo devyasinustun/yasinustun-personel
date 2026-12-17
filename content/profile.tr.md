@@ -9,7 +9,7 @@
 - **Konum:** İstanbul, Türkiye
 - **E-posta:** bm.yasinustun@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/yasin-%C3%BCst%C3%BCn-aa80669b/
-- **Site:** https://yasinustun.ustunsoft.com
+- **Site:** https://yasinustun.com
 
 ## Hero
 
@@ -93,7 +93,7 @@ Tümü: https://ustunsoft.com/tr/apps/
 - **Tabu Mabu** — Oyun · Unity, C# · 10.000+ indirme
   Kelimeleri anlatmanın en eğlenceli yolu.
   https://play.google.com/store/apps/details?id=com.ustunsoft.tabumabu
-- **Peckaroo: Kuş Macerası** — Oyun · Flutter · 1.000+ indirme
+- **Peckaroo: Kuş Macerası** — Oyun · Flutter · 10.000+ indirme
   Martı Reis'le simidi kap, esnafa şans getir, Marmara'yı uçarak gez!
   https://play.google.com/store/apps/details?id=com.ustunsoft.peckaroo
 - **Score Master** — Uygulama · Flutter · 1.000+ indirme
@@ -112,6 +112,7 @@ Tümü: https://ustunsoft.com/tr/apps/
 
 ## Sertifikalar
 
+- Angular Eğitimi — Udemy, 2026
 - Microservice Eğitimi — Udemy, 2023
 - .NET Core Eğitimi — Udemy, 2022
 - Design Patterns Eğitimi — BT Akademi, 2018

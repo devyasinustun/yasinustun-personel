@@ -9,7 +9,7 @@
 - **Location:** Istanbul, Türkiye
 - **Email:** bm.yasinustun@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/yasin-%C3%BCst%C3%BCn-aa80669b/
-- **Website:** https://yasinustun.ustunsoft.com/en/
+- **Website:** https://yasinustun.com/en/
 
 ## Hero
 
@@ -93,7 +93,7 @@ Download counts are Google Play lower bounds (they only grow). Ratings change, s
 - **Tabu Mabu** — Game · Unity, C# · 10,000+ downloads
   The most fun way to describe words.
   https://play.google.com/store/apps/details?id=com.ustunsoft.tabumabu
-- **Peckaroo: Bird Adventure** — Game · Flutter · 1,000+ downloads
+- **Peckaroo: Bird Adventure** — Game · Flutter · 10,000+ downloads
   Fly with Reis the gull: snatch simit, bring luck and tour Marmara!
   https://play.google.com/store/apps/details?id=com.ustunsoft.peckaroo
 - **Score Master** — App · Flutter · 1,000+ downloads
@@ -112,6 +112,7 @@ Download counts are Google Play lower bounds (they only grow). Ratings change, s
 
 ## Certificates
 
+- Angular Training — Udemy, 2026
 - Microservices Training — Udemy, 2023
 - .NET Core Training — Udemy, 2022
 - Design Patterns Training — BT Akademi, 2018
